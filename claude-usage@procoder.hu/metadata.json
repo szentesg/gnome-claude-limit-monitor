@@ -1,0 +1,10 @@
+{
+    "uuid": "claude-usage@procoder.hu",
+    "name": "Claude Usage",
+    "description": "Shows your Claude subscription usage limits (5-hour and weekly) in the top bar.\n\nUnofficial project, not affiliated with Anthropic. Requires Claude Code, logged in with a subscription account: the extension reads its access token from ~/.claude/.credentials.json and sends it only to api.anthropic.com.",
+    "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+    "gettext-domain": "claude-usage@procoder.hu",
+    "settings-schema": "org.gnome.shell.extensions.claude-usage",
+    "url": "https://github.com/szentesg/gnome-claude-limit-monitor",
+    "version-name": "1.0.0"
+}

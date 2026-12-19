@@ -1,0 +1,198 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the claude-usage-gnome package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: claude-usage-gnome\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-19 21:40+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Translators: short panel label, 5 hours
+#: claude-usage@procoder.hu/extension.js
+msgid "5h"
+msgstr ""
+
+#. Translators: short panel label, week
+#: claude-usage@procoder.hu/extension.js
+msgid "wk"
+msgstr ""
+
+#: claude-usage@procoder.hu/extension.js
+msgid "Refresh"
+msgstr ""
+
+#: claude-usage@procoder.hu/extension.js
+msgid "Usage on claude.ai"
+msgstr ""
+
+#: claude-usage@procoder.hu/extension.js
+msgid "Settings"
+msgstr ""
+
+#: claude-usage@procoder.hu/extension.js
+msgid "Claude usage limits"
+msgstr ""
+
+#: claude-usage@procoder.hu/extension.js
+msgid "Loading…"
+msgstr ""
+
+#: claude-usage@procoder.hu/extension.js
+#, javascript-format
+msgid "Extra usage enabled: %s used"
+msgstr ""
+
+#: claude-usage@procoder.hu/extension.js
+msgid "Extra usage enabled"
+msgstr ""
+
+#: claude-usage@procoder.hu/extension.js
+msgid "Showing the last successful data."
+msgstr ""
+
+#: claude-usage@procoder.hu/extension.js
+#, javascript-format
+msgid "Updated: %s"
+msgstr ""
+
+#. Translators: date format of the reset time, see g_date_time_format()
+#: claude-usage@procoder.hu/extension.js
+msgid "%a, %b %-d, %H:%M"
+msgstr ""
+
+#: claude-usage@procoder.hu/extension.js
+#, javascript-format
+msgid "Resets soon · %s"
+msgstr ""
+
+#. Translators: duration in days and hours
+#: claude-usage@procoder.hu/extension.js
+#, javascript-format
+msgid "%dd %dh"
+msgstr ""
+
+#. Translators: duration in hours and minutes
+#: claude-usage@procoder.hu/extension.js
+#, javascript-format
+msgid "%dh %dm"
+msgstr ""
+
+#. Translators: duration in minutes
+#: claude-usage@procoder.hu/extension.js
+#, javascript-format
+msgid "%dm"
+msgstr ""
+
+#. Translators: the first %s is a duration, the second one is a date
+#: claude-usage@procoder.hu/extension.js
+#, javascript-format
+msgid "Resets in %s · %s"
+msgstr ""
+
+#: claude-usage@procoder.hu/prefs.js
+msgid "Refresh interval (minutes)"
+msgstr ""
+
+#: claude-usage@procoder.hu/prefs.js
+msgid "Top bar"
+msgstr ""
+
+#: claude-usage@procoder.hu/prefs.js
+msgid "Show the weekly limit"
+msgstr ""
+
+#: claude-usage@procoder.hu/prefs.js
+msgid "Mini bars below the numbers"
+msgstr ""
+
+#: claude-usage@procoder.hu/prefs.js
+msgid "Colors"
+msgstr ""
+
+#: claude-usage@procoder.hu/prefs.js
+msgid "Yellow from (%)"
+msgstr ""
+
+#: claude-usage@procoder.hu/prefs.js
+msgid "Red from (%)"
+msgstr ""
+
+#: claude-usage@procoder.hu/usageClient.js
+#, javascript-format
+msgid "Network error: %s"
+msgstr ""
+
+#: claude-usage@procoder.hu/usageClient.js
+#, javascript-format
+msgid "%s not found – log in to Claude Code (claude → /login)."
+msgstr ""
+
+#: claude-usage@procoder.hu/usageClient.js
+#, javascript-format
+msgid "Cannot read the credentials file: %s"
+msgstr ""
+
+#: claude-usage@procoder.hu/usageClient.js
+msgid "invalid JSON"
+msgstr ""
+
+#: claude-usage@procoder.hu/usageClient.js
+msgid ""
+"No claude.ai OAuth token – log in to Claude Code with a subscription "
+"account, not an API key."
+msgstr ""
+
+#: claude-usage@procoder.hu/usageClient.js
+msgid "The token has expired or is invalid – start claude once to renew it."
+msgstr ""
+
+#: claude-usage@procoder.hu/usageClient.js
+msgid "Too many requests (HTTP 429) – increase the refresh interval."
+msgstr ""
+
+#: claude-usage@procoder.hu/usageClient.js
+#, javascript-format
+msgid "The request failed with HTTP %s."
+msgstr ""
+
+#: claude-usage@procoder.hu/usageClient.js
+msgid "The server response is not JSON."
+msgstr ""
+
+#: claude-usage@procoder.hu/usageClient.js
+msgid "Unexpected response format."
+msgstr ""
+
+#: claude-usage@procoder.hu/usageModel.js
+msgid "5-hour session"
+msgstr ""
+
+#: claude-usage@procoder.hu/usageModel.js
+msgid "Weekly – all models"
+msgstr ""
+
+#: claude-usage@procoder.hu/usageModel.js
+msgid "Weekly – Opus"
+msgstr ""
+
+#: claude-usage@procoder.hu/usageModel.js
+msgid "Weekly – Sonnet"
+msgstr ""
+
+#: claude-usage@procoder.hu/usageModel.js
+msgid "Weekly – OAuth apps"
+msgstr ""
+
+#: claude-usage@procoder.hu/usageModel.js
+msgid "Weekly – Cowork"
+msgstr ""

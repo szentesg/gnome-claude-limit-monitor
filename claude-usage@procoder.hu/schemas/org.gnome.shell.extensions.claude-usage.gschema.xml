@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.claude-usage" path="/org/gnome/shell/extensions/claude-usage/">
+    <key name="refresh-minutes" type="i">
+      <range min="1" max="120"/>
+      <default>5</default>
+      <summary>Refresh interval in minutes</summary>
+    </key>
+    <key name="show-weekly" type="b">
+      <default>true</default>
+      <summary>Show the weekly limit in the top bar</summary>
+    </key>
+    <key name="show-bars" type="b">
+      <default>true</default>
+      <summary>Show mini bars below the numbers</summary>
+    </key>
+    <key name="warn-threshold" type="i">
+      <range min="1" max="100"/>
+      <default>75</default>
+      <summary>Yellow from this percentage</summary>
+    </key>
+    <key name="critical-threshold" type="i">
+      <range min="1" max="100"/>
+      <default>90</default>
+      <summary>Red from this percentage</summary>
+    </key>
+  </schema>
+</schemalist>

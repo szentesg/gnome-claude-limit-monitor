@@ -1,0 +1,23 @@
+.claude-usage-panel { spacing: 8px; }
+.claude-usage-gauge { spacing: 1px; }
+.claude-usage-gauge-label { font-size: 0.85em; }
+
+.claude-usage-bar { background-color: rgba(128, 128, 128, 0.4); }
+.claude-usage-panel-bar { height: 3px; border-radius: 2px; }
+.claude-usage-menu-bar { height: 6px; border-radius: 3px; }
+.claude-usage-fill { border-radius: 2px; }
+
+.claude-usage-bg-unknown { background-color: transparent; }
+.claude-usage-bg-normal { background-color: #2ec27e; }
+.claude-usage-bg-warning { background-color: #e5a50a; }
+.claude-usage-bg-critical { background-color: #e01b24; }
+
+.claude-usage-normal { color: #2ec27e; }
+.claude-usage-warning { color: #e5a50a; }
+.claude-usage-critical { color: #ff5f57; }
+
+.claude-usage-details { spacing: 6px; width: 340px; }
+.claude-usage-title { font-weight: bold; font-size: 1.1em; }
+.claude-usage-percent { font-weight: bold; }
+.claude-usage-dim { font-size: 0.9em; }
+.claude-usage-error { font-size: 0.9em; color: #e5a50a; }
