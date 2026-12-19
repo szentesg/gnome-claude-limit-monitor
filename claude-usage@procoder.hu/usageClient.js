@@ -90,7 +90,7 @@ export class UsageClient {
 
     async _request(token, cancellable) {
         const _ = this._;
-        const message = Soup.Message.new('GET', GLib.getenv('CLAUDE_USAGE_URL') || USAGE_URL);
+        const message = Soup.Message.new('GET', USAGE_URL);
         // Never forward the token to another address
         message.add_flags(Soup.MessageFlags.NO_REDIRECT);
         const headers = message.get_request_headers();

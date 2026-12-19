@@ -13,6 +13,13 @@ The interface is available in English and Hungarian, following your system langu
 This is an unofficial community project, not affiliated with or endorsed by Anthropic.
 Using KDE Plasma? See [kde-claude-limit-monitor](https://github.com/szentesg/kde-claude-limit-monitor).
 
+> **Before you use it:** this project reads the login token of your Claude subscription from Claude
+> Code. Anthropic's [terms on credential use](https://code.claude.com/docs/en/legal-and-compliance)
+> say subscription logins are meant for Claude Code and Anthropic's own apps, and restrict their use
+> by third-party developers. They do not mention local, read-only tools like this one, so it is
+> unclear whether it is allowed, and Anthropic may enforce its terms without notice. Use it at your
+> own risk.
+
 ## Requirements
 
 - GNOME Shell 45 or newer
@@ -97,6 +104,13 @@ A felület angol és magyar nyelvű, a rendszer nyelvét követi.
 
 Nem hivatalos, közösségi projekt, nem áll kapcsolatban az Anthropickal.
 KDE Plasmát használsz? Nézd meg ezt: [kde-claude-limit-monitor](https://github.com/szentesg/kde-claude-limit-monitor).
+
+> **Használat előtt:** ez a projekt a Claude-előfizetésed belépési tokenjét olvassa ki a Claude
+> Code-ból. Az Anthropic [erre vonatkozó szabályai](https://code.claude.com/docs/en/legal-and-compliance)
+> szerint az előfizetéses belépés a Claude Code-hoz és az Anthropic saját alkalmazásaihoz való, és
+> korlátozzák, hogy külső fejlesztők használják. Az ilyen helyi, csak olvasó eszközöket nem említik,
+> ezért nem egyértelmű, hogy szabad-e, és az Anthropic előzetes értesítés nélkül is felléphet.
+> Csak saját felelősségre használd.
 
 ## Előfeltételek
 
